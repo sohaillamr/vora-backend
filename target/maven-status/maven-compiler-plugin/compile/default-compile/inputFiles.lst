@@ -1,0 +1,17 @@
+C:\Users\dell\Desktop\Vora\VORA 2\vora-backend\src\main\java\com\vora\builder\NoteBuilder.java
+C:\Users\dell\Desktop\Vora\VORA 2\vora-backend\src\main\java\com\vora\client\GroqClientManager.java
+C:\Users\dell\Desktop\Vora\VORA 2\vora-backend\src\main\java\com\vora\controller\NoteController.java
+C:\Users\dell\Desktop\Vora\VORA 2\vora-backend\src\main\java\com\vora\domain\BaseNote.java
+C:\Users\dell\Desktop\Vora\VORA 2\vora-backend\src\main\java\com\vora\domain\NoteStatus.java
+C:\Users\dell\Desktop\Vora\VORA 2\vora-backend\src\main\java\com\vora\domain\NoteType.java
+C:\Users\dell\Desktop\Vora\VORA 2\vora-backend\src\main\java\com\vora\domain\Priority.java
+C:\Users\dell\Desktop\Vora\VORA 2\vora-backend\src\main\java\com\vora\domain\TaskNote.java
+C:\Users\dell\Desktop\Vora\VORA 2\vora-backend\src\main\java\com\vora\domain\TextNote.java
+C:\Users\dell\Desktop\Vora\VORA 2\vora-backend\src\main\java\com\vora\domain\VoiceNote.java
+C:\Users\dell\Desktop\Vora\VORA 2\vora-backend\src\main\java\com\vora\dto\NoteRequest.java
+C:\Users\dell\Desktop\Vora\VORA 2\vora-backend\src\main\java\com\vora\dto\NoteResponse.java
+C:\Users\dell\Desktop\Vora\VORA 2\vora-backend\src\main\java\com\vora\exception\GlobalExceptionHandler.java
+C:\Users\dell\Desktop\Vora\VORA 2\vora-backend\src\main\java\com\vora\factory\NoteFactory.java
+C:\Users\dell\Desktop\Vora\VORA 2\vora-backend\src\main\java\com\vora\repository\NoteRepository.java
+C:\Users\dell\Desktop\Vora\VORA 2\vora-backend\src\main\java\com\vora\service\NoteService.java
+C:\Users\dell\Desktop\Vora\VORA 2\vora-backend\src\main\java\com\vora\VoraApplication.java
