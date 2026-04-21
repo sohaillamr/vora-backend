@@ -1,6 +1,7 @@
 package com.vora.controller;
 import com.vora.domain.BaseNote;
 import com.vora.dto.*;
+import com.vora.service.CaptureService;
 import com.vora.service.NoteService;
 import lombok.RequiredArgsConstructor;
 import org.springframework.http.HttpStatus;
@@ -13,10 +14,11 @@ import java.util.UUID;
 @RequiredArgsConstructor
 public class NoteController {
     private final NoteService service;
+    private final CaptureService captureService;
 
     @PostMapping
     @ResponseStatus(HttpStatus.CREATED)
-    public NoteResponse createNote(@RequestBody NoteRequest req) { return service.createNote(req); }
+    public NoteResponse createNote(@RequestBody NoteRequest req) { return captureService.captureAndProcess(req); }
 
     @GetMapping
     public List<BaseNote> getAllNotes() { return service.getAllNotes(); }
